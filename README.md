@@ -46,3 +46,11 @@ The controller follows the sequence S0 → S1 → S2 → S3 → S0. It stays in 
 ## Clock Cycle Selection
 
 The green light states (S0 and S2) are set to 100 clock cycles, while the yellow light states (S1 and S3) are set to 20 clock cycles.
+## State Diagram
+![State Diagram](state_diagram.png)
+
+## State Table
+![State Table](state_table.png)
+
+## Timing Table
+![Timing Table](timing_table.png)
