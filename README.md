@@ -38,3 +38,11 @@ The traffic light controller consists of four states:
 - S1: Road A is YELLOW and Road B is RED.
 - S2: Road A is RED and Road B is GREEN.
 - S3: Road A is RED and Road B is YELLOW.
+
+## State Transition Description
+
+The controller follows the sequence S0 → S1 → S2 → S3 → S0. It stays in the current state when "Timer_done = 0" and moves to the next state when "Timer_done = 1". Reset returns the controller to S0.
+
+## Clock Cycle Selection
+
+The green light states (S0 and S2) are set to 100 clock cycles, while the yellow light states (S1 and S3) are set to 20 clock cycles.
